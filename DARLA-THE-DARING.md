@@ -1,0 +1,3 @@
+DARLA THE DARING is an NPC with whom the main character is romantically involved. DARLA THE DARING enjoys winning at tic-tac-toe and further estranging the main character from his/her parents through her sexual exploits (or "sexploits").  
+
+DARLA plays an important role in the end game, where she will either hinder or help the main character's exodus to Outer Space (or possibly just the edge of Earth's atmosphere).
